@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Repetition Checker 🔍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 184</span>
+            <h1>🔍 SPAM TEXT DETECTOR</h1>
+            <p>Periksa kalimatmu apakah ada kata yang diulang-ulang secara berlebihan!</p>
+        </header>
+
+        <!-- Area Input Teks -->
+        <div class="input-section">
+            <label for="input-text">Masukkan Kalimat / Teks:</label>
+            <textarea id="input-text" placeholder="Ketik atau tempel teks di sini... (Contoh: halo halo halo apa kabar?)"></textarea>
+        </div>
+
+        <!-- Kartu Statistik Singkat -->
+        <div class="stats-row">
+            <div class="stat-box">
+                <span>Total Kata</span>
+                <strong id="stat-words">0</strong>
+            </div>
+            <div class="stat-box">
+                <span>Total Karakter</span>
+                <strong id="stat-chars">0</strong>
+            </div>
+        </div>
+
+        <!-- Status Hasil Deteksi -->
+        <div class="alert-box safe" id="alert-box">
+            <span id="alert-icon">✨</span>
+            <div class="alert-content">
+                <strong id="alert-title">Teks Aman</strong>
+                <p id="alert-desc">Tidak ditemukan pengulangan kata yang mencurigakan.</p>
+            </div>
+        </div>
+
+        <!-- Rincian Frekuensi Kata -->
+        <div class="frequency-section">
+            <h3>Frekuensi Kemunculan Kata:</h3>
+            <div class="freq-list" id="freq-list">
+                <span class="placeholder-freq">Belum ada data untuk dianalisis.</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
